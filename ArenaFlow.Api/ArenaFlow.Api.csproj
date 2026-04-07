@@ -10,4 +10,15 @@
         <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.14"/>
     </ItemGroup>
 
+    <ItemGroup>
+      <Folder Include="Controllers\" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\ArenaFlow.Application\ArenaFlow.Application.csproj" />
+      <ProjectReference Include="..\ArenaFlow.Domain\ArenaFlow.Domain.csproj" />
+      <ProjectReference Include="..\ArenaFlow.Infrastructure\ArenaFlow.Infrastructure.csproj" />
+      <ProjectReference Include="..\ArenaFlow.Persistence\ArenaFlow.Persistence.csproj" />
+    </ItemGroup>
+
 </Project>
